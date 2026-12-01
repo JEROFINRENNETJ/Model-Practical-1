@@ -1,4 +1,5 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b7d07202-8e90-45c4-9272-a951242d7bc9" /># Model-Practical-1
+#Model-Practical-1
+
 #Date: 1.12.2026
 
 #Output
