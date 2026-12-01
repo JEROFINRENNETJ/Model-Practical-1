@@ -1,4 +1,4 @@
-# MODEL-PRACTICAL-1-Design and Draft the given 2D Sketches in modelling software.
+# MODEL-PRACTICAL-1
 ## DATE:30-11-2026
 ## REF.NO:26009013
 ## AIM
